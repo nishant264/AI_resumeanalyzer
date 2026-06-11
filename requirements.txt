@@ -1,0 +1,25 @@
+# AI Resume Analyzer
+
+# Core
+streamlit>=1.28.0
+
+# PDF processing
+PyPDF2>=3.0.0
+
+# NLP
+spacy>=3.7.0
+
+# ML / Vectorisation
+scikit-learn>=1.3.0
+
+# Data manipulation (for charts)
+pandas>=2.0.0
+
+# Typing utilities (stdlib fallback for older Python)
+typing-extensions>=4.5.0
+
+# Testing
+pytest>=7.4.0
+
+# Sample resume generation (optional)
+fpdf2>=2.7.0

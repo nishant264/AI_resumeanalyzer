@@ -1,0 +1,87 @@
+{
+  "skills": [
+    {
+      "name": "Python",
+      "aliases": ["python", "python3", "python 3", "cpython"],
+      "related_terms": ["django", "flask", "fastapi", "pandas", "numpy", "pytorch", "tensorflow", "scikit-learn", "jupyter", "pip", "virtualenv", "poetry"],
+      "category": "Programming Languages"
+    },
+    {
+      "name": "SQL",
+      "aliases": ["sql", "mysql", "postgresql", "postgres", "sqlite", "tsql", "pl/sql", "transact-sql"],
+      "related_terms": ["database", "query", "rdbms", "relational database", "joins", "indexing", "normalization", "stored procedure"],
+      "category": "Databases"
+    },
+    {
+      "name": "Java",
+      "aliases": ["java", "java 8", "java 11", "java 17", "j2ee", "spring", "spring boot", "hibernate", "maven", "gradle", "junit"],
+      "related_terms": ["jvm", "intellij", "eclipse", "microservices", "rest api", "servlet", "jpa"],
+      "category": "Programming Languages"
+    },
+    {
+      "name": "JavaScript",
+      "aliases": ["javascript", "js", "ecmascript", "es6", "es2015", "vanilla js", "node.js", "nodejs"],
+      "related_terms": ["typescript", "npm", "yarn", "webpack", "babel", "async/await", "promises", "dom", "es modules"],
+      "category": "Programming Languages"
+    },
+    {
+      "name": "HTML",
+      "aliases": ["html", "html5", "html 5"],
+      "related_terms": ["dom", "web-components", "semantic html", "canvas", "svg", "accessibility", "w3c"],
+      "category": "Frontend"
+    },
+    {
+      "name": "CSS",
+      "aliases": ["css", "css3", "css 3"],
+      "related_terms": ["scss", "sass", "less", "flexbox", "grid", "bootstrap", "tailwind", "responsive design", "animations"],
+      "category": "Frontend"
+    },
+    {
+      "name": "React",
+      "aliases": ["react", "reactjs", "react.js", "react native"],
+      "related_terms": ["hooks", "redux", "context api", "jsx", "next.js", "create-react-app", "vite", "component", "state management"],
+      "category": "Frontend Frameworks"
+    },
+    {
+      "name": "Node.js",
+      "aliases": ["node.js", "nodejs", "node"],
+      "related_terms": ["express", "npm", "yarn", "package.json", "event loop", "async/await", "rest api", "websocket"],
+      "category": "Backend"
+    },
+    {
+      "name": "Machine Learning",
+      "aliases": ["machine learning", "ml", "deep learning", "artificial intelligence", "ai"],
+      "related_terms": ["neural network", "supervised learning", "unsupervised learning", "regression", "classification", "clustering", "nlp", "computer vision", "tensorflow", "pytorch", "scikit-learn", "keras", "xgboost", "random forest", "svm"],
+      "category": "Data Science & AI"
+    },
+    {
+      "name": "Data Structures and Algorithms",
+      "aliases": ["data structures", "algorithms", "dsa", "data structures and algorithms"],
+      "related_terms": ["array", "linked list", "stack", "queue", "tree", "graph", "hash table", "sorting", "searching", "dynamic programming", "recursion", "big o", "time complexity", "space complexity"],
+      "category": "Computer Science Fundamentals"
+    },
+    {
+      "name": "Git",
+      "aliases": ["git", "github", "gitlab", "bitbucket", "version control"],
+      "related_terms": ["commit", "branch", "merge", "pull request", "rebase", "repository", "ci/cd", "git flow", "stash", "clone"],
+      "category": "Dev Tools"
+    },
+    {
+      "name": "Docker",
+      "aliases": ["docker", "docker-compose", "container"],
+      "related_terms": ["kubernetes", "k8s", "containerization", "dockerfile", "image", "registry", "orchestration", "microservices"],
+      "category": "DevOps & Cloud"
+    }
+  ],
+  "categories": [
+    "Programming Languages",
+    "Databases",
+    "Frontend",
+    "Frontend Frameworks",
+    "Backend",
+    "Data Science & AI",
+    "Computer Science Fundamentals",
+    "Dev Tools",
+    "DevOps & Cloud"
+  ]
+}

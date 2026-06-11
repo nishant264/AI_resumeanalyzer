@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data (uploaded resumes are gitignored; the JSON database is tracked)
+data/*.pdf
+data/*.docx
+data/*.txt
+!data/.gitkeep
+!data/skills_database.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
